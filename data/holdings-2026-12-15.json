@@ -1,0 +1,192 @@
+{
+  "date": "2026-12-15",
+  "fetched_at": "2026-12-16T04:48:50.534866",
+  "holdings": [
+    {
+      "code": "2330",
+      "name": "台積電",
+      "weight": 17.26,
+      "shares": 20216000,
+      "change": 0.18,
+      "sector": "半導體"
+    },
+    {
+      "code": "2383",
+      "name": "台光電",
+      "weight": 8.23,
+      "shares": 5432000,
+      "change": 0.04,
+      "sector": "其他"
+    },
+    {
+      "code": "3017",
+      "name": "奇鋐",
+      "weight": 7.28,
+      "shares": 7732000,
+      "change": -0.16,
+      "sector": "其他"
+    },
+    {
+      "code": "2454",
+      "name": "聯發科",
+      "weight": 6.86,
+      "shares": 4793000,
+      "change": -0.57,
+      "sector": "半導體"
+    },
+    {
+      "code": "2345",
+      "name": "智邦",
+      "weight": 5.66,
+      "shares": 8363000,
+      "change": -0.04,
+      "sector": "其他"
+    },
+    {
+      "code": "3711",
+      "name": "日月光投控",
+      "weight": 5.65,
+      "shares": 27417000,
+      "change": -0.04,
+      "sector": "半導體"
+    },
+    {
+      "code": "3653",
+      "name": "健策",
+      "weight": 5.41,
+      "shares": 2639000,
+      "change": -0.05,
+      "sector": "其他"
+    },
+    {
+      "code": "3037",
+      "name": "欣興",
+      "weight": 5.02,
+      "shares": 20843000,
+      "change": -0.18,
+      "sector": "其他"
+    },
+    {
+      "code": "6223",
+      "name": "旺矽",
+      "weight": 4.44,
+      "shares": 2813000,
+      "change": -0.11,
+      "sector": "其他"
+    },
+    {
+      "code": "2327",
+      "name": "國巨*",
+      "weight": 3.31,
+      "shares": 23519000,
+      "change": 0.0,
+      "sector": "電子"
+    }
+  ],
+  "metrics": {
+    "scale": "鼎炫-KY         ",
+    "nav": "21000",
+    "return_ytd": "N/A",
+    "return_1y": "N/A",
+    "holdings_count": 10,
+    "last_updated": "2026-12-16 04:48"
+  },
+  "changes": {
+    "added": [
+      {
+        "code": "2327",
+        "name": "國巨*",
+        "weight": 3.31,
+        "shares": 23519000,
+        "change": 0.0,
+        "sector": "電子"
+      }
+    ],
+    "removed": [],
+    "increased": [
+      {
+        "code": "2330",
+        "name": "台積電",
+        "weight": 17.26,
+        "shares": 20216000,
+        "change": 0.18,
+        "sector": "半導體",
+        "shares_change": 0
+      },
+      {
+        "code": "2383",
+        "name": "台光電",
+        "weight": 8.23,
+        "shares": 5432000,
+        "change": 0.04,
+        "sector": "其他",
+        "shares_change": 0
+      }
+    ],
+    "decreased": [
+      {
+        "code": "2454",
+        "name": "聯發科",
+        "weight": 6.86,
+        "shares": 4793000,
+        "change": -0.57,
+        "sector": "半導體",
+        "shares_change": -434000
+      },
+      {
+        "code": "3037",
+        "name": "欣興",
+        "weight": 5.02,
+        "shares": 20843000,
+        "change": -0.18,
+        "sector": "其他",
+        "shares_change": 0
+      },
+      {
+        "code": "3017",
+        "name": "奇鋐",
+        "weight": 7.28,
+        "shares": 7732000,
+        "change": -0.16,
+        "sector": "其他",
+        "shares_change": 0
+      },
+      {
+        "code": "6223",
+        "name": "旺矽",
+        "weight": 4.44,
+        "shares": 2813000,
+        "change": -0.11,
+        "sector": "其他",
+        "shares_change": 0
+      },
+      {
+        "code": "3653",
+        "name": "健策",
+        "weight": 5.41,
+        "shares": 2639000,
+        "change": -0.05,
+        "sector": "其他",
+        "shares_change": 0
+      },
+      {
+        "code": "2345",
+        "name": "智邦",
+        "weight": 5.66,
+        "shares": 8363000,
+        "change": -0.04,
+        "sector": "其他",
+        "shares_change": 0
+      },
+      {
+        "code": "3711",
+        "name": "日月光投控",
+        "weight": 5.65,
+        "shares": 27417000,
+        "change": -0.04,
+        "sector": "半導體",
+        "shares_change": 0
+      }
+    ]
+  }
+}
